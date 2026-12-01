@@ -4,6 +4,28 @@ GPBam evaluates LLMs on 81 German public-law exam cases. Models write full legal
 
 **Read [SUBMISSION.md](SUBMISSION.md) first.** It lists what this branch withholds (the cases, the reference solutions, and the generated essays) and what that costs in reproducibility. This file documents the code as it was run; some entry points below need the withheld inputs and cannot execute here.
 
+## Paper
+
+**GPBam: A Retrieval-Aware German Public Law Exam Benchmark**, accepted at JURIX 2026.
+Preprint: [arXiv:2611.18981](https://arxiv.org/abs/2611.18981)
+
+## Citation
+
+If you use GPBam, please cite:
+
+```bibtex
+@misc{zubaer2026gpbamretrievalawaregermanpublic,
+      title={GPBam: A Retrieval-Aware German Public Law Exam Benchmark}, 
+      author={Abdullah Al Zubaer and Lorenz Wendlinger and Simon Alexander Nonn and Michael Granitzer and Jelena Mitrović},
+      year={2026},
+      eprint={2611.18981},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2611.18981}, 
+}
+```
+
+
 ## The score we report
 
 > **The `score` column in the result CSV is never reported.** Nothing in the reporting pipeline reads it. The reported Score is recomputed from the per-judge `score_Judge (<name>)` columns by [src/notebook_eval/essay_evaluation.py](src/notebook_eval/essay_evaluation.py):
